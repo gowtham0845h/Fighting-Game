@@ -1,0 +1,12 @@
+{
+  "models": {
+    "heroes": {},
+    "enemies": {},
+    "props": {},
+    "environments": {}
+  },
+  "animations": {},
+  "textures": {},
+  "hdr": {},
+  "audio": {}
+}

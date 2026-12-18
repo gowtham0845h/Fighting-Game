@@ -1,0 +1,6 @@
+{
+  "name": "IRON REALM: Last Fighters",
+  "description": "A 3D third-person action fighting game with 10 escalating maps, deep combat mechanics, intelligent enemies, a 3-phase Warlord boss battle, and online co-op & versus multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
